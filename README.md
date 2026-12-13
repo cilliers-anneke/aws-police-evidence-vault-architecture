@@ -21,3 +21,6 @@ Physical police dockets and unverified file stores risk missing pages, accidenta
 
 ## Repository Scope
 This public showcase contains architectural documentation and governance notices. Full Infrastructure-as-Code templates, Lambda handlers, and automated assertion tests are maintained in a private repository.
+
+## Copyright & Usage
+Copyright © 2026 Anneke Cilliers. All rights reserved. See [COPYRIGHT.md](./COPYRIGHT.md) for terms of use and restrictions.
