@@ -1,4 +1,3 @@
-# aws-police-evidence-vault-architecture
 # AWS Police Evidence Filing & Chain-of-Custody Retrieval System
 
 Reference cloud architecture for a digital witness-statement filing and courtroom retrieval system designed to prevent lost dockets, silent deletions, or tampering over multi-year legal timelines (such as a September 2024 witness statement required for a trial two years later).
